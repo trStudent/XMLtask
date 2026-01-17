@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:noNamespaceSchemaLocation="library.xsd">
+
+    <!-- James Gosling (2 книги) -->
+    <book id="1" total_count="10" available_count="7">
+        <title>Java Programming</title>
+        <author>James Gosling</author>
+        <year>2020</year>
+        <price>49.99</price>
+        <category>programming</category>
+    </book>
+
+    <book id="2" total_count="5" available_count="2">
+        <title>The Java Language Specification</title>
+        <author>James Gosling</author>
+        <year>2014</year>
+        <price>55.00</price>
+        <category>programming</category>
+    </book>
+
+    <!-- Erich Gamma -->
+    <book id="3" total_count="8" available_count="3">
+        <title>Design Patterns</title>
+        <author>Erich Gamma</author>
+        <year>1994</year>
+        <price>39.99</price>
+        <category>computer-science</category>
+    </book>
+
+    <!-- Robert Martin (3 книги) -->
+    <book id="4" total_count="15" available_count="12">
+        <title>Clean Code</title>
+        <author>Robert Martin</author>
+        <year>2008</year>
+        <price>42.50</price>
+        <category>software-engineering</category>
+    </book>
+
+    <book id="5" total_count="10" available_count="5">
+        <title>Clean Architecture</title>
+        <author>Robert Martin</author>
+        <year>2017</year>
+        <price>45.00</price>
+        <category>software-engineering</category>
+    </book>
+
+    <book id="6" total_count="7" available_count="7">
+        <title>Clean Agile</title>
+        <author>Robert Martin</author>
+        <year>2019</year>
+        <price>35.99</price>
+        <category>software-engineering</category>
+    </book>
+
+    <!-- Martin Fowler (2 книги) -->
+    <book id="7" total_count="12" available_count="4">
+        <title>Refactoring</title>
+        <author>Martin Fowler</author>
+        <year>2018</year>
+        <price>52.99</price>
+        <category>programming</category>
+    </book>
+
+    <book id="8" total_count="6" available_count="1">
+        <title>Patterns of Enterprise Application Architecture</title>
+        <author>Martin Fowler</author>
+        <year>2002</year>
+        <price>58.00</price>
+        <category>computer-science</category>
+    </book>
+
+    <!-- Joshua Bloch (2 книги) -->
+    <book id="9" total_count="20" available_count="18">
+        <title>Effective Java</title>
+        <author>Joshua Bloch</author>
+        <year>2018</year>
+        <price>47.00</price>
+        <category>programming</category>
+    </book>
+
+    <book id="10" total_count="4" available_count="0">
+        <title>Java Puzzlers</title>
+        <author>Joshua Bloch</author>
+        <year>2005</year>
+        <price>32.00</price>
+        <category>programming</category>
+    </book>
+
+    <!-- Разные авторы -->
+    <book id="11" total_count="3" available_count="2">
+        <title>The Art of Computer Programming</title>
+        <author>Donald Knuth</author>
+        <year>1968</year>
+        <price>150.00</price>
+        <category>algorithms</category>
+    </book>
+
+    <book id="12" total_count="9" available_count="6">
+        <title>Head First Java</title>
+        <author>Kathy Sierra</author>
+        <year>2003</year>
+        <price>29.99</price>
+        <category>programming</category>
+    </book>
+
+    <book id="13" total_count="11" available_count="10">
+        <title>The Pragmatic Programmer</title>
+        <author>Andrew Hunt</author>
+        <year>1999</year>
+        <price>44.00</price>
+        <category>software-engineering</category>
+    </book>
+
+    <book id="14" total_count="5" available_count="5">
+        <title>Introduction to Algorithms</title>
+        <author>Thomas Cormen</author>
+        <year>2009</year>
+        <price>85.00</price>
+        <category>algorithms</category>
+    </book>
+
+    <book id="15" total_count="6" available_count="3">
+        <title>Code Complete</title>
+        <author>Steve McConnell</author>
+        <year>2004</year>
+        <price>40.00</price>
+        <category>software-engineering</category>
+    </book>
+
+</library>
